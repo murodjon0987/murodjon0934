@@ -1,0 +1,15 @@
+div p{
+  color: red;
+}
+
+div > p{
+  color: blue;
+}
+
+h2 + p{
+  font-family: cursive;
+}
+
+h2 ~ b{
+  font-family: monospace;
+}
